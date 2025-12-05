@@ -1,0 +1,43 @@
+.category-section {
+  position: relative;
+}
+
+.product-slider {
+  gap: 1rem;
+  scroll-behavior: smooth;
+}
+
+.slider-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  background-color: rgba(0, 0, 0, 0.3);
+  color: white;
+  font-size: 1.5rem;
+  cursor: pointer;
+  display: none; /* hidden by default */
+  z-index: 2;
+  transition: background-color 0.2s;
+}
+
+.slider-arrow:hover {
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+.category-section:hover .slider-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.slider-arrow.left {
+  left: 0;
+}
+
+.slider-arrow.right {
+  right: 0;
+}
