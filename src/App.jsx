@@ -7,7 +7,7 @@ import ProductDetails from "./Pages/ProductDetails";
 import Footer from "./Components/Footer";
 import Account from "./Pages/Account";
 import Login from "./Pages/Login";
-import SingUP from "./Pages/SingUP";
+import Signup from "./Pages/SignUp";
 import Checkout from "./Pages/Checkout";
 import NotFound from "./Pages/NotFound";
 
@@ -21,7 +21,7 @@ function App() {
       <Navbar />
       <Routes>
          <Route path="/login" element={<Login />} />
-        <Route path="/signup" element={<SingUP/>} />
+        <Route path="/signup" element={<Signup/>} />
         <Route path="/Checkout" element={<Checkout />} />
         <Route path="/account" element={<Account />} />
         <Route path="/" element={<Home />} />

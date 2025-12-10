@@ -19,30 +19,30 @@ export default function Checkout() {
   };
 
   const handlePlaceOrder = () => {
-    const { name, mobile, address } = form;
+  const { name, mobile, address } = form;
 
-    if (!name || !mobile || !address) {
-      alert("Please fill all required fields");
-      return;
-    }
+  // Validation
+  if (!name || !mobile || !address) {
+    alert("Please fill all required fields");
+    return; 
+  }
 
-    // create order object
-    const order = {
-      items: cart,
-      total: totalPrice,
-      date: new Date().toLocaleString(),
-    };
-
-    addOrder(order); // save order to User Auth Context (localStorage)
-
-    alert("Order Placed Successfully!");
-
-    clearCart(); // empty cart after order
-
-    setTimeout(() => {
-      navigate("/"); // redirect home
-    }, 2000);
+  // Create order object
+  const order = {
+    items: cart,
+    total: totalPrice,
+    date: new Date().toLocaleString(),
   };
+
+  addOrder(order);  
+  alert("Order Placed Successfully!");
+
+  clearCart();
+
+  setTimeout(() => {
+    navigate("/");
+  }, 2000);
+};
 
   return (
     <div className="container mt-4">

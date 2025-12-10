@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 import { useContext } from "react";
 import { CartContext } from "../Context/CartContext";
 import { motion } from "framer-motion";
@@ -85,8 +87,9 @@ export default function Cart() {
             whileTap={{ scale: 0.95 }}
             onHoverStart={() => console.log("hover start")}
             className="btn btn-warning w-100 py-2 fw-bold"
-          >
-            <a href="/checkout">Proceed to Checkout</a>
+          ><Link to="/checkout" className="btn btn-warning me-2">
+                     Proceed to Checkout
+                    </Link>
           </motion.button>
       )}
       

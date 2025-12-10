@@ -60,7 +60,7 @@ export default function Navbar() {
             <i className="bi bi-search"></i>
           </button>
 
-          <Link to="/cart" className="btn btn-warning me-2">
+          <Link to="/cart" className="btn btn-warning me-5 padding-2">
             Cart ({cart.length})
           </Link>
 

@@ -1,6 +1,6 @@
-import banner1 from "../Assets/banner1.jpg";
-import banner2 from "../Assets/banner2.jpg";
-import banner3 from "../Assets/banner3.jpg";
+import banner1 from "../assets/Banner1.jpg";
+import banner2 from "../assets/Banner2.jpg";
+import banner3 from "../assets/Banner3.jpg";
 
 export default function BannerSlider() {
   return (
